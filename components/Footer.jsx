@@ -48,7 +48,8 @@ export function Footer() {
         <div className="mt-10 flex flex-col items-center gap-1 font-hand text-lg text-ink-soft">
           <span>{profile.email}</span>
           <span>
-            {profile.phone} · {profile.location}
+            {profile.phone ? `${profile.phone} · ` : ""}
+            {profile.location}
           </span>
         </div>
 

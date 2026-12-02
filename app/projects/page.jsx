@@ -6,7 +6,7 @@ import { SectionHeading } from "@/components/scrapbook/SectionHeading";
 export const metadata = {
   title: "Projects",
   description:
-    "Voice agents, language models & multimodal experiments — the full stack of notes.",
+    "Full-stack projects in team collaboration and doctor appointment management.",
 };
 
 export default function ProjectsPage() {
@@ -25,8 +25,8 @@ export default function ProjectsPage() {
       />
 
       <p className="mx-auto -mt-8 mb-14 max-w-lg text-center font-hand text-xl text-ink-soft">
-        Notes from the lab — voice agents, language models &amp; multimodal
-        experiments.
+        Full-stack applications for collaborative teams and better appointment
+        management.
       </p>
 
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
